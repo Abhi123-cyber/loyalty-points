@@ -21,5 +21,6 @@ Add administrative controls for adjusting staking parameters.
 Integrate with a front-end UI for better user experience.
 
 5. Contract Address
-(Replace this after deploying on the Stacks testnet or mainnet)
-SPXXXXXXX.BASIC-STAKING
+   sender address-STMJK9ZQ6FBEZ0XPTBB3GXKQ8TX9VARFVF6B24SE
+   
+<img width="1901" height="909" alt="Screenshot 2025-08-12 145306" src="https://github.com/user-attachments/assets/bf0a4845-4285-4f42-b821-958c598bb662" />
